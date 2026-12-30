@@ -9,8 +9,8 @@
     "ratesTimes": ["08:30", "14:30"]
   },
   "channels": {
-    "email": { "enabled": true, "digest": true, "instant": true, "minImportance": 1 },
-    "telegram": { "enabled": true, "digest": true, "instant": true, "minImportance": 2 }
+    "email": { "enabled": false, "digest": true, "instant": true, "minImportance": 1 },
+    "telegram": { "enabled": false, "digest": true, "instant": true, "minImportance": 2 }
   },
   "digest": {
     "times": ["07:00", "17:00", "22:00"],
