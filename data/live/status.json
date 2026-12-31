@@ -1,114 +1,114 @@
 {
   "desks": {
     "global-corporate": {
-      "total": 137,
-      "last24h": 64,
-      "lastItemAt": "2026-12-30T23:14:35Z"
-    },
-    "vn-equities": {
-      "total": 80,
-      "last24h": 33,
-      "lastItemAt": "2026-12-30T23:00:00Z"
-    },
-    "vn-macro": {
-      "total": 162,
-      "last24h": 76,
-      "lastItemAt": "2026-12-30T23:00:00Z"
-    },
-    "us-equities": {
-      "total": 255,
-      "last24h": 97,
-      "lastItemAt": "2026-12-30T22:59:35Z"
-    },
-    "global-macro": {
-      "total": 48,
-      "last24h": 24,
-      "lastItemAt": "2026-12-30T21:20:02Z"
-    },
-    "fx": {
-      "total": 5,
-      "last24h": 3,
-      "lastItemAt": "2026-12-30T19:28:00Z"
-    },
-    "commodities": {
-      "total": 41,
-      "last24h": 16,
-      "lastItemAt": "2026-12-30T18:37:00Z"
-    },
-    "vn-corporate": {
-      "total": 125,
+      "total": 138,
       "last24h": 61,
-      "lastItemAt": "2026-12-30T18:00:00Z"
+      "lastItemAt": "2026-12-31T03:43:51Z"
     },
     "vn-banks": {
-      "total": 46,
-      "last24h": 19,
-      "lastItemAt": "2026-12-30T17:36:00Z"
+      "total": 58,
+      "last24h": 29,
+      "lastItemAt": "2026-12-31T03:38:00Z"
+    },
+    "us-equities": {
+      "total": 226,
+      "last24h": 99,
+      "lastItemAt": "2026-12-31T03:26:20Z"
+    },
+    "vn-corporate": {
+      "total": 130,
+      "last24h": 56,
+      "lastItemAt": "2026-12-31T03:24:00Z"
+    },
+    "vn-equities": {
+      "total": 78,
+      "last24h": 32,
+      "lastItemAt": "2026-12-31T03:21:00Z"
+    },
+    "commodities": {
+      "total": 45,
+      "last24h": 17,
+      "lastItemAt": "2026-12-31T03:14:00Z"
+    },
+    "vn-macro": {
+      "total": 173,
+      "last24h": 72,
+      "lastItemAt": "2026-12-31T03:04:00Z"
+    },
+    "global-macro": {
+      "total": 45,
+      "last24h": 27,
+      "lastItemAt": "2026-12-31T02:43:00Z"
+    },
+    "fx": {
+      "total": 6,
+      "last24h": 2,
+      "lastItemAt": "2026-12-31T01:54:00Z"
     },
     "bank-rates": {
       "total": 1,
-      "last24h": 1,
+      "last24h": 0,
       "lastItemAt": "2026-12-30T01:50:00Z"
     }
   },
-  "generatedAt": "2026-12-30T23:15:42Z",
+  "generatedAt": "2026-12-31T03:46:32Z",
   "mode": "live",
   "sources": {
     "vnexpress-kd": {
       "name": "VnExpress",
       "ok": true,
       "items": 60,
-      "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 8,
+      "at": "2026-12-31T03:43:51Z"
     },
     "cafef-ck": {
       "name": "CafeF",
       "ok": true,
       "items": 50,
-      "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 2,
+      "at": "2026-12-31T03:43:51Z"
     },
     "cafef-nh": {
       "name": "CafeF",
       "ok": true,
       "items": 50,
-      "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 12,
+      "at": "2026-12-31T03:43:51Z"
     },
     "cafef-vm": {
       "name": "CafeF",
       "ok": true,
       "items": 50,
-      "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 11,
+      "at": "2026-12-31T03:43:51Z"
     },
     "cafef-dn": {
       "name": "CafeF",
       "ok": true,
       "items": 50,
-      "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 10,
+      "at": "2026-12-31T03:43:51Z"
     },
     "vietstock-cp": {
       "name": "Vietstock",
       "ok": true,
       "items": 20,
-      "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 3,
+      "at": "2026-12-31T03:43:51Z"
     },
     "tuoitre-kd": {
       "name": "Tuổi Trẻ",
       "ok": true,
       "items": 50,
-      "new": 2,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 5,
+      "at": "2026-12-31T03:43:51Z"
     },
     "thanhnien-kt": {
       "name": "Thanh Niên",
       "ok": true,
       "items": 50,
-      "new": 5,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 8,
+      "at": "2026-12-31T03:43:51Z"
     },
     "vneconomy-ck": {
       "name": "VnEconomy",
@@ -120,151 +120,151 @@
       "ok": true,
       "items": 30,
       "new": 4,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "cnbc-econ": {
       "name": "CNBC",
       "ok": true,
       "items": 30,
       "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "cnbc-earn": {
       "name": "CNBC",
       "ok": true,
       "items": 30,
       "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "marketwatch-top": {
       "name": "MarketWatch",
       "ok": true,
       "items": 10,
-      "new": 7,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 1,
+      "at": "2026-12-31T03:43:51Z"
     },
     "fed-monetary": {
       "name": "Federal Reserve",
       "ok": true,
       "items": 15,
-      "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 0,
+      "at": "2026-12-31T03:43:51Z"
     },
     "ecb-press": {
       "name": "ECB",
       "ok": true,
       "items": 15,
       "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "wsj-markets": {
       "name": "Wall Street Journal",
       "ok": true,
       "items": 61,
-      "new": 6,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 8,
+      "at": "2026-12-31T03:43:51Z"
     },
     "wsj-economy": {
       "name": "Wall Street Journal",
       "ok": true,
       "items": 36,
       "new": 2,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "ft-markets": {
       "name": "Financial Times",
       "ok": true,
       "items": 25,
       "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "ft-economy": {
       "name": "Financial Times",
       "ok": true,
       "items": 25,
-      "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 1,
+      "at": "2026-12-31T03:43:51Z"
     },
     "economist-fe": {
       "name": "The Economist",
       "ok": true,
       "items": 300,
       "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "yahoo-spx": {
       "name": "Yahoo Finance",
       "ok": true,
       "items": 20,
-      "new": 20,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 15,
+      "at": "2026-12-31T03:43:51Z"
     },
     "nikkei-asia": {
       "name": "Nikkei Asia",
       "ok": true,
       "items": 50,
-      "new": 6,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 2,
+      "at": "2026-12-31T03:43:51Z"
     },
     "scmp-business": {
       "name": "South China Morning Post",
       "ok": true,
       "items": 50,
-      "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 3,
+      "at": "2026-12-31T03:43:51Z"
     },
     "cnbc-asia": {
       "name": "CNBC",
       "ok": true,
       "items": 30,
-      "new": 1,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 0,
+      "at": "2026-12-31T03:43:51Z"
     },
     "bbc-business": {
       "name": "BBC",
       "ok": true,
       "items": 49,
-      "new": 7,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 8,
+      "at": "2026-12-31T03:43:51Z"
     },
     "guardian-business": {
       "name": "The Guardian",
       "ok": true,
       "items": 19,
-      "new": 4,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 3,
+      "at": "2026-12-31T03:43:51Z"
     },
     "guardian-economics": {
       "name": "The Guardian",
       "ok": true,
       "items": 20,
-      "new": 3,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 4,
+      "at": "2026-12-31T03:43:51Z"
     },
     "boe-news": {
       "name": "Bank of England",
       "ok": true,
       "items": 50,
       "new": 0,
-      "at": "2026-12-30T23:14:35Z"
+      "at": "2026-12-31T03:43:51Z"
     },
     "boj-news": {
       "name": "Bank of Japan",
       "ok": true,
       "items": 49,
-      "new": 4,
-      "at": "2026-12-30T23:14:35Z"
+      "new": 3,
+      "at": "2026-12-31T03:43:51Z"
     }
   },
   "jobs": {
     "news": {
-      "lastRun": "2026-12-30T23:14:35Z",
+      "lastRun": "2026-12-31T03:43:51Z",
       "ok": true,
-      "newItems": 77,
+      "newItems": 115,
       "stored": 1500
     },
     "market": {
-      "lastRun": "2026-12-30T23:15:17Z",
+      "lastRun": "2026-12-31T03:44:07Z",
       "ok": true,
       "fetched": 45,
       "live": [
@@ -317,7 +317,7 @@
       "errors": []
     },
     "rates": {
-      "lastRun": "2026-12-30T10:16:45Z",
+      "lastRun": "2026-12-31T03:44:29Z",
       "ok": true,
       "banks": [
         "VCB",
@@ -332,16 +332,16 @@
       ]
     },
     "alerts": {
-      "lastRun": "2026-12-30T23:15:41Z",
-      "candidates": 1,
-      "skipped": "quiet hours"
+      "lastRun": "2026-12-31T03:46:32Z",
+      "candidates": 7,
+      "skipped": null
     },
     "digest": {
       "lastRun": "2026-12-30T10:18:53Z",
       "slot": "Afternoon"
     },
     "telegram": {
-      "lastRun": "2026-12-30T23:15:41Z",
+      "lastRun": "2026-12-31T03:46:32Z",
       "ok": true,
       "commands": 0
     }
